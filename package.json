@@ -1,6 +1,6 @@
 {
   "name": "@sharpapi/sharpapi-node-detect-address",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "SharpAPI.com Node.js SDK for detecting addresses in text",
   "main": "src/index.js",
   "scripts": {
