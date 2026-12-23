@@ -9,6 +9,8 @@
 
 **SharpAPI Address Detector** parses text content and extracts any physical addresses found within. Perfect for data validation, content moderation, and location extraction from unstructured text.
 
+Learn more about the [Address Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/address-detector) on SharpAPI.com.
+
 ---
 
 ## 📋 Table of Contents
@@ -111,7 +113,7 @@ service.apiJobStatusPollingWait = 180;  // Wait up to 3 minutes
 // ... (implementation depends on specific service)
 ```
 
-For more examples, visit the [Product Page](https://sharpapi.com/en/catalog/ai/content-marketing-automation).
+For more examples, visit the [Product Page](https://sharpapi.com/en/catalog/ai/content-marketing-automation/address-detector).
 
 ---
 
@@ -138,7 +140,7 @@ API errors throw `SharpApiError` (from `@sharpapi/sharpapi-node-core`) with `sta
 
 For detailed API specifications, refer to:
 - [Postman Documentation](https://documenter.getpostman.com/view/31106842/2s9Ye8faUp)
-- [Product Page](https://sharpapi.com/en/catalog/ai/content-marketing-automation)
+- [Product Page](https://sharpapi.com/en/catalog/ai/content-marketing-automation/address-detector)
 
 ---
 
@@ -147,6 +149,12 @@ For detailed API specifications, refer to:
 - [@sharpapi/sharpapi-node-detect-emails](https://www.npmjs.com/package/@sharpapi/sharpapi-node-detect-emails)
 - [@sharpapi/sharpapi-node-detect-phones](https://www.npmjs.com/package/@sharpapi/sharpapi-node-detect-phones)
 - [@sharpapi/sharpapi-node-detect-urls](https://www.npmjs.com/package/@sharpapi/sharpapi-node-detect-urls)
+
+Related APIs on SharpAPI.com:
+
+- [Spam Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/spam-detector)
+- [Web Scraping API](https://sharpapi.com/en/catalog/utility/web-scraping-api)
+- [Keywords/Tags Generator API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/keywords-tags-generator)
 
 ---
 
